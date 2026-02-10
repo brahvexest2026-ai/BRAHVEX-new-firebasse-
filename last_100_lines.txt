@@ -1,0 +1,60 @@
+﻿.\gradlew.bat : WARNING: A 
+restricted method in 
+java.lang.System has been 
+called
+At line:1 char:13
++ cd android; .\gradlew.bat 
+assembleDebug > 
+..\gradle_log.txt 2>&1
++             ~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (WARNI  
+  NG: A rest...has been c   
+ alled:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+WARNING: 
+java.lang.System::load has 
+been called by net.rubygrape
+fruit.platform.internal.Nati
+veLibraryLoader in an 
+unnamed module (file:/C:/Use
+rs/asus/.gradle/wrapper/dist
+s/gradle-8.14-all/c2qonpi39x
+1mddn7hk5gh9iqj/gradle-8.14/
+lib/native-platform-0.22-mil
+estone-28.jar)
+WARNING: Use --enable-native
+-access=ALL-UNNAMED to 
+avoid a warning for callers 
+in this module
+WARNING: Restricted methods 
+will be blocked in a future 
+release unless native 
+access is enabled
+
+Starting a Gradle Daemon, 1 incompatible Daemon could not be reused, use --status for details
+
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+25.0.2
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get more 
+log output.
+> Run with --scan to get 
+full insights.
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 12s
